@@ -1,0 +1,14 @@
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\bin\Debug\BizVentory.exe.config
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\bin\Debug\BizVentory.exe
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\bin\Debug\BizVentory.pdb
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.Form1.resources
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.Properties.Resources.resources
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.exe
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.pdb
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.exe.config
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.Form2.resources
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.Home.resources
+C:\Users\PC\source\repos\OOP INVENTORY\BizVentory\obj\Debug\BizVentory.Product_Catalog.resources

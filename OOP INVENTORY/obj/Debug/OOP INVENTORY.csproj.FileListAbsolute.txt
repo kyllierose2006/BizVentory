@@ -1,0 +1,10 @@
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\bin\Debug\OOP INVENTORY.exe.config
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\bin\Debug\OOP INVENTORY.exe
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\bin\Debug\OOP INVENTORY.pdb
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\obj\Debug\OOP INVENTORY.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\obj\Debug\OOP_INVENTORY.Form1.resources
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\obj\Debug\OOP_INVENTORY.Properties.Resources.resources
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\obj\Debug\OOP INVENTORY.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\obj\Debug\OOP INVENTORY.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\obj\Debug\OOP INVENTORY.exe
+C:\Users\PC\source\repos\OOP INVENTORY\OOP INVENTORY\obj\Debug\OOP INVENTORY.pdb
